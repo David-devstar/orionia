@@ -1,0 +1,1307 @@
+/* Login Page Styles */
+.login-container {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #0a0e27 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Login Page Styles */
+.login-container {
+    width: 100vw;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #0a0e27 100%);
+    display: flex;
+    flex-direction: column;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    position: relative;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+/* Top Navigation */
+.login-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 10;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.nav-brand:hover {
+    transform: scale(1.05);
+}
+
+.nav-brand-name {
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+    margin: 0;
+    letter-spacing: -0.02em;
+    text-shadow: 0 2px 10px rgba(59, 130, 246, 0.3);
+    transition: all 0.3s ease;
+}
+
+.nav-brand:hover .nav-brand-name {
+    text-shadow: 0 2px 15px rgba(59, 130, 246, 0.5);
+}
+
+.login-content {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 12rem 2rem 4rem 2rem;
+    margin-top: 80px;
+    min-height: calc(100vh + 200px);
+}
+
+/* Form Header */
+.form-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding-top: 2rem;
+}
+
+.form-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+    opacity: 0.9;
+    text-shadow: 0 2px 10px rgba(59, 130, 246, 0.3);
+}
+
+/* Form Container */
+.login-form-container {
+    width: 100%;
+    max-width: 700px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 4.5rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    margin: 0 auto;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* Error and Success Messages */
+.error-message {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    color: #fca5a5;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.success-message {
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    color: #86efac;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.error-text {
+    color: #fca5a5;
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+    display: block;
+}
+
+.form-input.error {
+    border-color: rgba(239, 68, 68, 0.5);
+    background: rgba(239, 68, 68, 0.05);
+}
+
+.form-input.error:focus {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+/* Form Groups */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-label {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+}
+
+.input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 2rem;
+    font-size: 1.8rem;
+    z-index: 1;
+}
+
+.form-input {
+    width: 100%;
+    padding: 2rem 2rem 2rem 5rem;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    color: white;
+    font-size: 1.4rem;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.form-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.password-toggle {
+    position: absolute;
+    right: 2rem;
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    font-size: 1.8rem;
+    padding: 0.25rem;
+    border-radius: 4px;
+    transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Forgot Password */
+.forgot-password {
+    text-align: right;
+    margin-top: -0.5rem;
+}
+
+.forgot-link {
+    color: #3b82f6;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.forgot-link:hover {
+    color: #60a5fa;
+}
+
+/* Login Button */
+.login-button {
+    width: 100%;
+    padding: 2rem;
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(59, 130, 246, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.login-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(59, 130, 246, 0.6);
+}
+
+.login-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.login-button.loading {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+}
+
+/* Divider */
+.login-divider {
+    position: relative;
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.login-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.divider-text {
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.6);
+    padding: 0 1rem;
+    font-size: 0.9rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* Alternative Login */
+.alternative-login {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.alt-login-btn {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.alt-login-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.alt-icon {
+    font-size: 2.2rem;
+}
+
+.alt-icon-img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 8px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.alt-login-btn:hover .alt-icon-img {
+    transform: scale(1.1);
+}
+
+.gmail-btn:hover {
+    border-color: rgba(234, 67, 53, 0.5);
+    box-shadow: 0 4px 15px rgba(234, 67, 53, 0.2);
+}
+
+.pin-btn:hover {
+    border-color: rgba(99, 102, 241, 0.5);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.25);
+}
+
+.alt-text {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Create Account */
+.create-account {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.create-text {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.1rem;
+}
+
+.create-link {
+    color: #3b82f6;
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    text-decoration: underline;
+}
+
+.create-link:hover {
+    color: #60a5fa;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .login-content {
+        padding: 10rem 1.5rem 3rem 1.5rem;
+        margin-top: 70px;
+        min-height: calc(100vh + 150px);
+        align-items: flex-start;
+    }
+
+    .login-form-container {
+        max-width: 650px;
+        padding: 4rem;
+    }
+
+    .nav-brand-name {
+        font-size: 1.8rem;
+    }
+
+    .form-title {
+        font-size: 2.2rem;
+    }
+
+    .form-header {
+        padding-top: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .login-nav {
+        height: 70px;
+        padding: 0 1rem;
+    }
+
+    .nav-brand-name {
+        font-size: 1.6rem;
+    }
+
+    .login-content {
+        margin-top: 70px;
+        padding: 8rem 1rem 3rem 1rem;
+        min-height: calc(100vh + 100px);
+        align-items: flex-start;
+    }
+
+    .login-form-container {
+        padding: 3.5rem;
+        max-width: 100%;
+    }
+
+    .form-title {
+        font-size: 2rem;
+    }
+
+    .form-header {
+        padding-top: 1rem;
+        margin-bottom: 3rem;
+    }
+
+    .form-input {
+        font-size: 1.3rem;
+        padding: 1.8rem 1.8rem 1.8rem 4.5rem;
+    }
+
+    .login-button {
+        font-size: 1.3rem;
+        padding: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-nav {
+        height: 60px;
+        padding: 0 1rem;
+    }
+
+    .nav-brand-name {
+        font-size: 1.4rem;
+    }
+
+    .login-content {
+        margin-top: 60px;
+        padding: 6rem 0.5rem 2rem 0.5rem;
+        min-height: calc(100vh + 80px);
+        align-items: flex-start;
+    }
+
+    .login-form-container {
+        padding: 2.5rem;
+    }
+
+    .form-title {
+        font-size: 1.8rem;
+    }
+
+    .form-header {
+        padding-top: 0.5rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .form-input {
+        font-size: 1.2rem;
+        padding: 1.6rem 1.6rem 1.6rem 3.8rem;
+    }
+
+    .input-icon {
+        left: 1.6rem;
+        font-size: 1.6rem;
+    }
+
+    .password-toggle {
+        right: 1.6rem;
+        font-size: 1.6rem;
+    }
+
+    .login-button {
+        font-size: 1.2rem;
+        padding: 1.6rem;
+    }
+
+    .alternative-login {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .alt-login-btn {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1rem;
+        padding: 1.6rem;
+    }
+
+    .alt-icon-img {
+        width: 2rem;
+        height: 2rem;
+    }
+}
+
+/* ══════════════════════════════════════════════════════════
+   PIN Login Modal
+══════════════════════════════════════════════════════════ */
+
+.pin-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 1rem;
+    animation: pinOverlayIn 0.25s ease;
+}
+
+@keyframes pinOverlayIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.pin-modal {
+    background: linear-gradient(145deg, #1a1f3a 0%, #12172e 100%);
+    border: 1px solid rgba(99, 102, 241, 0.35);
+    border-radius: 24px;
+    width: 100%;
+    max-width: 440px;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.05);
+    overflow: hidden;
+    animation: pinModalIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes pinModalIn {
+    from {
+        opacity: 0;
+        transform: scale(0.88) translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Header */
+.pin-modal-header {
+    background: linear-gradient(135deg, #3b82f6 0%, #6366f1 50%, #8b5cf6 100%);
+    padding: 2.2rem 2rem 1.8rem;
+    text-align: center;
+    position: relative;
+}
+
+.pin-modal-icon-wrap {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    backdrop-filter: blur(6px);
+}
+
+.pin-modal-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.pin-modal-title {
+    margin: 0 0 0.4rem;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.5px;
+}
+
+.pin-modal-subtitle {
+    margin: 0;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.5;
+    padding: 0 1rem;
+}
+
+.pin-modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+    line-height: 1;
+}
+
+.pin-modal-close:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Body */
+.pin-modal-body {
+    padding: 2rem;
+}
+
+/* Email field */
+.pin-email-group {
+    margin-bottom: 1.6rem;
+}
+
+.pin-email-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 0.5rem;
+}
+
+.pin-email-input-wrap {
+    position: relative;
+}
+
+.pin-email-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.1rem;
+    pointer-events: none;
+}
+
+.pin-email-input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1.5px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 0.9rem 1rem 0.9rem 2.8rem;
+    font-size: 1rem;
+    color: #fff;
+    outline: none;
+    transition: border-color 0.25s, box-shadow 0.25s;
+    box-sizing: border-box;
+}
+
+.pin-email-input::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+.pin-email-input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+    background: rgba(255, 255, 255, 0.09);
+}
+
+/* PIN Digits */
+.pin-digits-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.pin-digits-row {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.4rem;
+}
+
+.pin-digit-input {
+    width: 64px;
+    height: 72px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #fff;
+    text-align: center;
+    outline: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    caret-color: transparent;
+}
+
+.pin-digit-input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+    background: rgba(99, 102, 241, 0.1);
+    transform: scale(1.05);
+}
+
+.pin-digit-filled {
+    border-color: #6366f1;
+    background: rgba(99, 102, 241, 0.12);
+}
+
+.pin-digit-input.pin-input-error {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+    animation: pinShake 0.35s ease;
+}
+
+@keyframes pinShake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-5px);
+    }
+
+    60% {
+        transform: translateX(5px);
+    }
+}
+
+/* Mensajes */
+.pin-msg {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.2rem;
+}
+
+.pin-msg-error {
+    background: rgba(239, 68, 68, 0.12);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #fca5a5;
+}
+
+.pin-msg-success {
+    background: rgba(34, 197, 94, 0.12);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    color: #86efac;
+}
+
+/* Botón submit */
+.pin-submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, #3b82f6, #6366f1, #8b5cf6);
+    background-size: 200% 200%;
+    border: none;
+    border-radius: 14px;
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    letter-spacing: 0.3px;
+    margin-bottom: 1.2rem;
+    min-height: 52px;
+}
+
+.pin-submit-btn:hover:not(:disabled) {
+    background-position: right center;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(99, 102, 241, 0.45);
+}
+
+.pin-submit-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.pin-submit-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Spinner */
+.pin-spinner {
+    width: 22px;
+    height: 22px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: pinSpin 0.7s linear infinite;
+    display: inline-block;
+}
+
+@keyframes pinSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Nota inferior */
+.pin-modal-note {
+    text-align: center;
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.4);
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════
+   MODAL 2FA — Google Authenticator
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Overlay */
+.twofa-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 16px;
+    animation: twofaOverlayIn 0.25s ease;
+}
+
+@keyframes twofaOverlayIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Card principal */
+.twofa-modal {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    background: #0f1220;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    box-shadow:
+        0 0 0 1px rgba(99, 102, 241, 0.1),
+        0 32px 64px rgba(0, 0, 0, 0.6),
+        0 0 80px rgba(99, 102, 241, 0.12);
+    animation: twofaModalIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes twofaModalIn {
+    from {
+        opacity: 0;
+        transform: scale(0.88) translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* ── Header ── */
+.twofa-modal-header {
+    position: relative;
+    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #1e1b4b 100%);
+    padding: 36px 28px 28px;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Efecto de brillo difuso detrás del escudo */
+.twofa-header-glow {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(ellipse, rgba(139, 92, 246, 0.35) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Botón cerrar */
+.twofa-close-btn {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    z-index: 2;
+}
+
+.twofa-close-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+}
+
+/* Icono escudo */
+.twofa-shield-icon {
+    position: relative;
+    z-index: 1;
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 16px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(139, 92, 246, 0.4);
+    box-shadow: 0 0 24px rgba(139, 92, 246, 0.3);
+}
+
+.twofa-shield-icon svg {
+    width: 38px;
+    height: 38px;
+}
+
+/* Títulos */
+.twofa-title {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 8px;
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.3px;
+}
+
+.twofa-subtitle {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 1.5;
+}
+
+.twofa-subtitle strong {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* ── Body ── */
+.twofa-modal-body {
+    padding: 28px 28px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Fila de instrucción */
+.twofa-instruction-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: rgba(99, 102, 241, 0.08);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    border-radius: 12px;
+    padding: 10px 14px;
+}
+
+.twofa-app-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.twofa-app-icon {
+    font-size: 1.1rem;
+}
+
+.twofa-app-name {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #a5b4fc;
+}
+
+.twofa-arrow {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.3);
+    font-weight: 300;
+}
+
+.twofa-code-hint {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Label */
+.twofa-digits-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.45);
+    text-align: center;
+    margin-bottom: -4px;
+}
+
+/* Fila de dígitos */
+.twofa-digits-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* Input individual */
+.twofa-digit-input {
+    width: 50px;
+    height: 58px;
+    border-radius: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-align: center;
+    outline: none;
+    transition: all 0.2s ease;
+    caret-color: #6366f1;
+    -moz-appearance: textfield;
+}
+
+.twofa-digit-input::-webkit-outer-spin-button,
+.twofa-digit-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+.twofa-digit-input:focus {
+    border-color: #6366f1;
+    background: rgba(99, 102, 241, 0.12);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2), 0 4px 12px rgba(99, 102, 241, 0.15);
+    transform: translateY(-2px);
+}
+
+.twofa-digit-filled {
+    border-color: rgba(99, 102, 241, 0.5);
+    background: rgba(99, 102, 241, 0.1);
+}
+
+.twofa-input-error {
+    border-color: #f87171 !important;
+    background: rgba(248, 113, 113, 0.08) !important;
+    animation: twoFAShake 0.35s ease;
+}
+
+.twofa-input-success {
+    border-color: #34d399 !important;
+    background: rgba(52, 211, 153, 0.1) !important;
+}
+
+@keyframes twoFAShake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-5px);
+    }
+
+    40% {
+        transform: translateX(5px);
+    }
+
+    60% {
+        transform: translateX(-3px);
+    }
+
+    80% {
+        transform: translateX(3px);
+    }
+}
+
+/* Hint timer */
+.twofa-digits-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 0.78rem;
+    color: rgba(255, 255, 255, 0.35);
+    margin-top: -4px;
+}
+
+.twofa-refresh-icon {
+    font-size: 0.9rem;
+}
+
+/* Mensajes */
+.twofa-msg {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    animation: twoFAMsgIn 0.25s ease;
+}
+
+@keyframes twoFAMsgIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.twofa-msg-icon {
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.twofa-msg-error {
+    background: rgba(248, 113, 113, 0.1);
+    border: 1px solid rgba(248, 113, 113, 0.3);
+    color: #fca5a5;
+}
+
+.twofa-msg-success {
+    background: rgba(52, 211, 153, 0.1);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    color: #6ee7b7;
+}
+
+/* Botón principal */
+.twofa-submit-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 20px rgba(99, 102, 241, 0.35);
+    letter-spacing: 0.01em;
+    margin-top: 4px;
+}
+
+.twofa-submit-btn:hover:not(:disabled) {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(99, 102, 241, 0.45);
+}
+
+.twofa-submit-btn:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: 0 2px 10px rgba(99, 102, 241, 0.3);
+}
+
+.twofa-submit-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.twofa-btn-loading {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%) !important;
+    cursor: wait !important;
+    opacity: 1 !important;
+}
+
+.twofa-btn-success {
+    background: linear-gradient(135deg, #059669 0%, #34d399 100%) !important;
+    box-shadow: 0 4px 20px rgba(52, 211, 153, 0.35) !important;
+    opacity: 1 !important;
+    cursor: default !important;
+}
+
+/* Spinner */
+.twofa-spinner {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border: 2.5px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: twoFASpin 0.7s linear infinite;
+}
+
+@keyframes twoFASpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Nota inferior */
+.twofa-back-note {
+    text-align: center;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.35);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.twofa-back-note strong {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.twofa-back-note em {
+    font-style: normal;
+    color: #a5b4fc;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .twofa-modal {
+        border-radius: 20px 20px 0 0;
+    }
+
+    .twofa-digit-input {
+        width: 44px;
+        height: 52px;
+        font-size: 1.4rem;
+        border-radius: 12px;
+    }
+
+    .twofa-digits-row {
+        gap: 8px;
+    }
+
+    .twofa-modal-header {
+        padding: 28px 20px 22px;
+    }
+
+    .twofa-modal-body {
+        padding: 22px 20px 28px;
+    }
+}

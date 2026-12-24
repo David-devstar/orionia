@@ -1,0 +1,79 @@
+.service-card {
+  background-color: #1A202C;
+  border: 1px solid #2D3748;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.service-card-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.service-card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+}
+
+.service-card-description {
+  color: #A0AEC0;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.service-card-price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #4FD1C5;
+  margin-bottom: 1.5rem;
+}
+
+.service-card-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+  color: #A0AEC0;
+  text-align: left;
+}
+
+.service-card-features li {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.service-card-features li::before {
+  content: '✓';
+  color: #4FD1C5;
+  margin-right: 0.5rem;
+  font-weight: bold;
+}
+
+.service-card-button {
+  background-color: #4FD1C5;
+  color: #1A202C;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.service-card-button:hover {
+  background-color: #38B2AC;
+}

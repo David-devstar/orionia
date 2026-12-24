@@ -1,0 +1,35 @@
+.help-banner {
+    background-color: #007bff;
+    color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem 0;
+}
+
+.help-banner-content h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.5rem;
+}
+
+.help-banner-content p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.help-banner-button {
+    background-color: white;
+    color: #007bff;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.help-banner-button:hover {
+    background-color: #f0f0f0;
+}
